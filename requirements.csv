@@ -1,0 +1,9 @@
+division_id,subject,faculty_id,required_hours
+1,Mathematics,101,4
+1,Physics,102,3
+2,Chemistry,103,4
+2,Mathematics,101,3
+3,English,104,2
+3,ComputerScience,105,5
+4,Physics,102,3
+5,Chemistry,103,4
